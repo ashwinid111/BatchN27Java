@@ -1,0 +1,118 @@
+Here are some **Python practice questions** on **if, else, elif, and nested if-else**, arranged from **basic → medium → advanced**, so students can gradually improve their logic building.
+
+I’ve written them like classroom/assignment questions (not answers), so students can try themselves first.
+
+---
+
+## 🟢 Basic Level (if–else)
+
+1. Check whether a number is **positive or negative**.
+2. Check whether a number is **even or odd**.
+3. Check whether a person is **eligible to vote (age ≥ 18)**.
+4. Find the **greater number** between two numbers.
+5. Check whether a number is **divisible by 5**.
+6. Check whether a character is **vowel or consonant**.
+7. Check whether a number is **multiple of 3 and 7**.
+8. Print **"Pass"** if marks ≥ 35, otherwise **"Fail"**.
+
+---
+
+## 🟡 Medium Level (elif ladder)
+
+9. Accept marks and print grade:
+
+   * 90+ → A
+   * 75–89 → B
+   * 50–74 → C
+   * Below 50 → Fail
+
+10. Create a **simple calculator** using operator (+, -, *, /).
+
+11. Check whether a number is:
+
+* Positive
+* Negative
+* Zero
+
+12. Find the **largest among three numbers**.
+
+13. Check whether a year is **Leap Year or not**.
+
+14. Input temperature and print:
+
+* Cold (< 15)
+* Warm (15–30)
+* Hot (> 30)
+
+15. Input day number (1–7) and print **day name**.
+
+16. Input month number and print **number of days in that month**.
+
+---
+
+## 🔵 Nested if–else Level
+
+17. Check whether a number is:
+
+* Positive → then check Even or Odd
+* Negative → print "Negative number"
+
+18. Accept salary and years of service:
+
+* If service > 5 years → bonus 10%
+* Else → bonus 5%
+
+19. Login system:
+
+* If username correct → check password
+* Else → print "Invalid user"
+
+20. Find largest among three numbers using **nested if only** (not elif).
+
+21. Bank withdrawal:
+
+* If balance > 0
+  → if withdrawal amount ≤ balance → allow
+  → else insufficient balance
+* Else account empty
+
+22. Movie ticket pricing:
+
+* Age < 5 → Free
+* 5–18 → ₹100
+* 19–60 → ₹150
+* Senior citizen → ₹80
+
+23. Electricity bill:
+
+* First 100 units → ₹5/unit
+* Next 100 → ₹7/unit
+* Above 200 → ₹10/unit
+  (Use nested conditions)
+
+24. Admission eligibility:
+
+* Marks ≥ 60 → eligible
+  → if sports certificate → extra scholarship
+* Else not eligible
+
+25. ATM PIN check:
+
+* If correct → show options (Withdraw/Balance)
+* Else print "Wrong PIN"
+
+---
+
+## 🔴 Challenge Problems (Logic building)
+
+26. Check whether a number is **prime or not** (using conditions only).
+27. Build a **menu-driven restaurant bill** using if-elif.
+28. Rock–Paper–Scissors game (user vs computer).
+29. Calculate income tax based on slabs.
+30. Student result system:
+
+* If all subjects pass → Pass
+* If one fail → ATKT
+* More than one fail → Fail
+
+
